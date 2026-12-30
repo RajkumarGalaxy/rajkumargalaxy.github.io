@@ -1,0 +1,62 @@
+[
+ {
+  "topic": "NLP",
+  "kind": "Tutorial",
+  "title": "Finish NLP Tasks in Two Lines of Code",
+  "url": "https://www.kaggle.com/rajkumarl/nlp-tutorial-finish-tasks-in-two-lines-of-code"
+ },
+ {
+  "topic": "NLP",
+  "kind": "Tutorial",
+  "title": "Unwrapping Transformers Pipeline",
+  "url": "https://www.kaggle.com/rajkumarl/nlp-tutorial-unwrapping-transformers-pipeline"
+ },
+ {
+  "topic": "NLP",
+  "kind": "Tutorial",
+  "title": "Exploring HuggingFace Tokenizers",
+  "url": "https://www.kaggle.com/rajkumarl/nlp-tutorial-exploring-tokenizers"
+ },
+ {
+  "topic": "NLP",
+  "kind": "Tutorial",
+  "title": "Fine-Tuning BERT in PyTorch",
+  "url": "https://www.kaggle.com/rajkumarl/nlp-tutorial-fine-tuning-in-pytorch"
+ },
+ {
+  "topic": "NLP",
+  "kind": "Tutorial",
+  "title": "Fine-Tuning BERT in TensorFlow",
+  "url": "https://www.kaggle.com/rajkumarl/nlp-tutorial-fine-tuning-in-tensorflow"
+ },
+ {
+  "topic": "NLP",
+  "kind": "Tutorial",
+  "title": "Fine-Tuning BERT with HuggingFace Trainer API",
+  "url": "https://www.kaggle.com/rajkumarl/nlp-tutorial-fine-tuning-with-trainer-api"
+ },
+ {
+  "topic": "Computer Vision",
+  "kind": "Tutorial",
+  "title": "Computer Vision - Basic Image Processing with Python",
+  "url": "https://www.kaggle.com/rajkumarl/computer-vision-basic-image-processing"
+ },
+ {
+  "topic": "Computer Vision",
+  "kind": "Tutorial",
+  "title": "Computer Vision - Linear Filtering",
+  "url": "https://www.kaggle.com/rajkumarl/computer-vision-linear-filtering"
+ },
+ {
+  "topic": "Computer Vision",
+  "kind": "Tutorial",
+  "title": "How To Convert MATLAB File Into PNG Image File?",
+  "url": "https://www.kaggle.com/rajkumarl/how-to-convert-matlab-file-into-png-image-file"
+ },
+ {
+  "topic": "Data Scraping",
+  "kind": "Tutorial",
+  "title": "Ruddit Comment Extraction from Reddit using PRAW",
+  "url": "https://www.kaggle.com/rajkumarl/ruddit-comment-extraction"
+ }
+]

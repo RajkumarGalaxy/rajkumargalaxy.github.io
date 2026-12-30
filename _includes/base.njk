@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>{{ title }} | Rajkumar Lakshmanamoorthy</title>
+  <meta content="{{ description | default('Blog of Rajkumar Lakshmanamoorthy: tutorials and research reviews on Python, machine learning, NLP, computer vision and LLMs.') }}" name="description">
+  <link href="/assets/img/favicon.png" rel="icon">
+  <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="/assets/css/main.css" rel="stylesheet">
+  <link href="/assets/css/prism.css" rel="stylesheet">
+  <link href="/assets/css/blog.css" rel="stylesheet">
+  {% block head %}{% endblock %}
+</head>
+<body class="blog-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+    <div class="profile-img">
+      <img src="/assets/img/my-profile-img.jpg" alt="Rajkumar Lakshmanamoorthy" class="img-fluid rounded-circle">
+    </div>
+    <a href="/" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">Rajkumar Lakshmanamoorthy</h1>
+    </a>
+    <div class="social-links text-center">
+      <a href="https://linkedin.com/in/rajkumarl" target="_blank" rel="noopener" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/RajkumarGalaxy" target="_blank" rel="noopener" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://kaggle.com/rajkumarl" target="_blank" rel="noopener" title="Kaggle"><i class="bi bi-bar-chart-line"></i></a>
+      <a href="https://stackoverflow.com/users/17485743/rajkumar-data" target="_blank" rel="noopener" title="Stack Overflow"><i class="bi bi-stack-overflow"></i></a>
+      <a href="https://leetcode.com/u/RajkumarGalaxy" target="_blank" rel="noopener" title="LeetCode"><i class="bi bi-code-square"></i></a>
+    </div>
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="/#hero"><i class="bi bi-house navicon"></i> Home</a></li>
+        <li><a href="/#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="/#skills"><i class="bi bi-tools navicon"></i> Skills</a></li>
+        <li><a href="/#experience"><i class="bi bi-briefcase navicon"></i> Experience</a></li>
+        <li><a href="/#projects"><i class="bi bi-hdd-stack navicon"></i> Projects</a></li>
+        <li><a href="/#certifications"><i class="bi bi-award navicon"></i> Certifications</a></li>
+        <li><a href="/#education"><i class="bi bi-mortarboard navicon"></i> Education</a></li>
+        <li><a href="/blog/" class="active"><i class="bi bi-journal-text navicon"></i> Blog</a></li>
+        <li><a href="/#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    {{ content | safe }}
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">Rajkumar Lakshmanamoorthy</strong> <span>All Rights Reserved</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // minimal sidebar toggle for small screens
+    var t = document.querySelector('.header-toggle');
+    if (t) t.addEventListener('click', function () {
+      document.querySelector('#header').classList.toggle('header-show');
+      t.classList.toggle('bi-list'); t.classList.toggle('bi-x');
+    });
+    var st = document.getElementById('scroll-top');
+    window.addEventListener('scroll', function () { st.classList.toggle('active', window.scrollY > 100); });
+    st.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

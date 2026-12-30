@@ -1,0 +1,33 @@
+---
+layout: base.njk
+---
+{% set posts = collections.posts %}
+<section class="section blog-post">
+  <div class="container">
+    <p class="mb-3"><a href="/blog/"><i class="bi bi-arrow-left"></i> All posts</a></p>
+    <article>
+      <h1 class="post-title">{{ title }}</h1>
+      <div class="published-box">
+        <i class="bi bi-newspaper"></i>
+        <span>
+          Originally published on
+          {% if aim_url %}<a href="{{ aim_url }}" target="_blank" rel="noopener canonical"><strong>{{ publication }}</strong></a>{% else %}<strong>{{ publication }}</strong>{% endif %}
+          on <time datetime="{{ date | isoDate }}">{{ date | prettyDate }}</time>.
+          {% if aim_url %}<a href="{{ aim_url }}" target="_blank" rel="noopener">Read the original <i class="bi bi-box-arrow-up-right"></i></a>{% endif %}
+        </span>
+      </div>
+      <p class="post-meta">{{ content | readingTime }} min read
+        {% for t in tags %}<a class="tag-chip" href="/blog/?tag={{ t }}">{{ t | tagLabel }}</a>{% endfor %}
+      </p>
+      {% if cover %}<img class="post-cover" src="{{ cover }}" alt="" loading="lazy">{% endif %}
+      <div class="post-body">{{ content | safe }}</div>
+    </article>
+    <nav class="post-nav d-flex justify-content-between mt-5">
+      {% for p in posts %}{% if p.url == page.url %}
+        {% set prev = posts[loop.index0 + 1] %}{% set next = posts[loop.index0 - 1] %}
+        <div>{% if prev %}<a href="{{ prev.url }}"><i class="bi bi-arrow-left"></i> {{ prev.data.title }}</a>{% endif %}</div>
+        <div class="text-end">{% if loop.index0 > 0 and next %}<a href="{{ next.url }}">{{ next.data.title }} <i class="bi bi-arrow-right"></i></a>{% endif %}</div>
+      {% endif %}{% endfor %}
+    </nav>
+  </div>
+</section>

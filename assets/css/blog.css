@@ -1,0 +1,23 @@
+.blog-page .section { padding-top: 40px; }
+.post-title { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+.published-box { background: #f1f6fb; border-left: 4px solid var(--accent-color, #149ddd); padding: 12px 16px; margin-bottom: 12px; border-radius: 4px; }
+.published-box i.bi-newspaper { margin-right: 8px; color: var(--accent-color, #149ddd); }
+.post-meta { color: #6c757d; font-size: .9rem; }
+.tag-chip { display: inline-block; padding: 2px 10px; margin: 2px 4px; border: 1px solid #cfd8e3; border-radius: 14px; font-size: .8rem; color: #455565; text-decoration: none; }
+.tag-chip:hover, .tag-chip.active { background: var(--accent-color, #149ddd); color: #fff; border-color: var(--accent-color, #149ddd); }
+.post-cover { max-width: 100%; border-radius: 6px; margin: 12px 0 20px; }
+.post-body { max-width: 860px; line-height: 1.75; font-size: 1.02rem; }
+.post-body h2 { margin-top: 2rem; font-size: 1.5rem; font-weight: 600; }
+.post-body h3 { margin-top: 1.5rem; font-size: 1.25rem; font-weight: 600; }
+.post-body img { max-width: 100%; height: auto; display: block; margin: 1.2rem auto; }
+.post-body pre { border-radius: 6px; padding: 1rem; font-size: .85rem; overflow-x: auto; }
+.post-body :not(pre) > code { background: #eef1f4; color: #b02a37; padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+.post-body table { border-collapse: collapse; margin: 1rem 0; }
+.post-body th, .post-body td { border: 1px solid #dee2e6; padding: 6px 10px; }
+.post-card { display: flex; gap: 14px; height: 100%; padding: 14px; border: 1px solid #e3e8ee; border-radius: 8px; background: #fff; color: inherit; text-decoration: none; transition: box-shadow .15s; }
+.post-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.1); color: inherit; }
+.post-card img { width: 140px; height: 100px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+.post-card h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 4px; }
+.post-card .meta { font-size: .8rem; color: #6c757d; margin-bottom: 4px; }
+.post-card p { font-size: .88rem; margin: 0; }
+@media (max-width: 575px) { .post-card { flex-direction: column; } .post-card img { width: 100%; height: 160px; } }

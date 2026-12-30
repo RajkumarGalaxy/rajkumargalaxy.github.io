@@ -1,0 +1,446 @@
+{
+  "how-to-use-plotly-in-colab": {
+    "source": "An intensive guide to use Plotly for beautiful plots in Colab.docx",
+    "folder": "03-01 Plotly JupyterDash",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 8
+  },
+  "a-complete-python-guide-to-anova": {
+    "source": "ANOVA.docx",
+    "folder": "04-19 ANOVA",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 12
+  },
+  "guide-to-avalanche-a-python-library-for-continual-learning": {
+    "source": "Avalanche.docx",
+    "folder": "04-27 Avalanche",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 8
+  },
+  "beginners-guide-to-linear-regression-in-python": {
+    "source": "Beginners Guide To Linear Regression In Python.docx",
+    "folder": "05-19 linear regression",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 20
+  },
+  "beginners-guide-to-logistic-regression-in-python": {
+    "source": "Beginners Guide to Logistic Regression in Python.docx",
+    "folder": "05-20 logistic regression",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 17
+  },
+  "beginners-guide-to-text-generation-with-rnns": {
+    "source": "Beginners Guide To Text Generation With RNNs.docx",
+    "folder": "05-27 Beginners Guide to Text Generation with RNNs",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 16
+  },
+  "what-is-classsr-and-how-it-helps-in-super-resolution-networks": {
+    "source": "ClassSR.docx",
+    "folder": "03-30 ClassSR Super Resolution",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 8
+  },
+  "comprehensive-guide-to-dimensionality-reduction-for-data-scientists": {
+    "source": "Comprehensive Guide To Dimensionality Reduction.docx",
+    "folder": "05-13 comprehensive Dimensionality Reduction",
+    "match_score": 0.89,
+    "notes": [],
+    "images": 0
+  },
+  "comprehensive-guide-to-ensemble-methods-for-data-scientists": {
+    "source": "Comprehensive Guide to Ensemble Method.docx",
+    "folder": "05-18 ensemble methods",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 3
+  },
+  "comprehensive-guide-to-transformers": {
+    "source": "Comprehensive Guide To Transformers.docx",
+    "folder": "05-28 Comprehensive Guide to Transformers",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 0
+  },
+  "getting-started-with-computer-vision-using-tensorflow-keras": {
+    "source": "Computer Vision Using TensorFlow Keras.docx",
+    "folder": "05-06 Computer Vision TF Keras",
+    "match_score": 0.77,
+    "notes": [],
+    "images": 19
+  },
+  "ctrl-a-conditional-transformer-language-model": {
+    "source": "CTRL_ A Conditional Transformer Language Model.docx",
+    "folder": "03-15 CTRL salesforce",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 8
+  },
+  "complete-guide-to-datetime-parsing-with-pandas": {
+    "source": "DateTime-Parsing With Pandas.docx",
+    "folder": "04-30 Date-Parsing with Pandas",
+    "match_score": 0.92,
+    "notes": [],
+    "images": 22
+  },
+  "complete-python-guide-to-deep-imbalanced-regression": {
+    "source": "Deep Imbalanced Regression.docx",
+    "folder": "05-26 Imbalanced Regression",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 16
+  },
+  "complete-guide-to-delight-deep-and-light-weight-transformer": {
+    "source": "DeLighT.docx",
+    "folder": "03-17 DeLight transformer",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 7
+  },
+  "complete-guide-to-dsne-a-velocity-visualization-tool": {
+    "source": "DSNE_ A Velocity Visualization Tool.docx",
+    "folder": "04-06 DSNE",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 19
+  },
+  "how-electra-outperforms-roberta-albert-and-xlnet": {
+    "source": "ELECTRA.docx",
+    "folder": "03-16 ELECTRA",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 10
+  },
+  "complete-guide-to-enconter-entity-constrained-insertion-transformer-for": {
+    "source": "ENCONTER.docx",
+    "folder": "03-24 ENCONTER",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 9
+  },
+  "python-code-for-evaluation-metrics-in-ml-ai-for-classification-problems": {
+    "source": "Evaluation metrics for Classification.docx",
+    "folder": "03-04 Evaluation metrics for Classification",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 8
+  },
+  "hands-on-guide-to-the-evolved-transformer-on-neural-machine-translation": {
+    "source": "Evolved Transformer.docx",
+    "folder": "03-12 Evolved Transformer",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 5
+  },
+  "what-is-face-identity-disentanglement-and-how-it-outperformed-gans": {
+    "source": "Face Identity Disentanglement via Latent Space Mapping.docx",
+    "folder": "03-09 Face Identity Disentanglement",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 12
+  },
+  "how-facebook-s-d2go-brings-detectron2-to-mobile": {
+    "source": "Facebook’s D2Go.docx",
+    "folder": "05-03 facebook's D2Go",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 17
+  },
+  "getting-started-with-deep-learning-using-tensorflow-keras": {
+    "source": "Getting Started With Deep Learning Using TensorFlow Keras.docx",
+    "folder": "05-04 Deep Learning using TF Keras",
+    "match_score": 0.66,
+    "notes": [],
+    "images": 20
+  },
+  "getting-started-with-image-generation-using-tensorflow-keras": {
+    "source": "Getting Started With Image Generation Using TensorFlow.docx",
+    "folder": "05-21 Image Generation",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 11
+  },
+  "guide-to-giotto-time-a-time-series-forecasting-python-library": {
+    "source": "giotto-time.docx",
+    "folder": "04-20 Giotto-Time",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 20
+  },
+  "complete-guide-to-goodness-of-fit-test-using-python": {
+    "source": "Goodness of Fit Test.docx",
+    "folder": "04-28 Goodness-of-Fit Test",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 17
+  },
+  "guide-to-google-s-stac-an-ssl-framework-for-object-detection": {
+    "source": "Google’s STAC For Object Detection.docx",
+    "folder": "05-05 Google STAC",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 6
+  },
+  "what-is-gsdt-gnns-for-simultaneous-detection-and-tracking": {
+    "source": "GSDT_ Joint MOT using GNN.docx",
+    "folder": "04-05 Joint MOT GNN",
+    "match_score": 0.7,
+    "notes": [],
+    "images": 14
+  },
+  "python-guide-to-hisd-image-to-image-translation-via-hierarchical-style": {
+    "source": "HiSD_ Image-to-image translation.docx",
+    "folder": "03-26 HiSD image disentanglement",
+    "match_score": 0.63,
+    "notes": [],
+    "images": 12
+  },
+  "complete-guide-to-image-processing-with-opencv-in-python": {
+    "source": "Image Processing with OpenCV.docx",
+    "folder": "04-21 Image Processing OpenCV",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 17
+  },
+  "how-amazon-s-image-recipe-hierarchical-transformer-excels-in-cross-modal-recipe": {
+    "source": "Image-Recipe Transformer.docx",
+    "folder": "03-31 Recipe retrieval",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 11
+  },
+  "hands-on-guide-to-interpret-machine-learning-with-shap": {
+    "source": "Interpret ML with SHAP.docx",
+    "folder": "03-02 Shap - Interpret ML",
+    "match_score": 0.62,
+    "notes": [],
+    "images": 9
+  },
+  "guide-to-labelcloud-a-python-tool-for-annotating-3d-point-clouds": {
+    "source": "labelCloud.docx",
+    "folder": "05-11 labelCloud",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 7
+  },
+  "guide-to-layoutparser-a-document-image-analysis-python-library": {
+    "source": "Layout Parser.docx",
+    "folder": "04-23 LayoutParser",
+    "match_score": 0.96,
+    "notes": [],
+    "images": 9
+  },
+  "complete-guide-to-linear-algebra-for-data-scientists-with-numpy": {
+    "source": "Linear Algebra with NumPy.docx",
+    "folder": "04-26 NumPy Linear Algebra",
+    "match_score": 0.62,
+    "notes": [],
+    "images": 36
+  },
+  "python-guide-to-maximum-likelihood-estimation": {
+    "source": "Maximum Likelihood Estimation.docx",
+    "folder": "04-16 MLE Python",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 5
+  },
+  "guide-to-mmdetection-an-object-detection-python-toolbox": {
+    "source": "MMDetection.docx",
+    "folder": "04-22 MMDetection",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 12
+  },
+  "python-guide-to-neural-body-converting-2d-images-to-3d": {
+    "source": "Neural Body.docx",
+    "folder": "03-23 Neural Body",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 10
+  },
+  "complete-guide-to-neural-non-rigid-tracking": {
+    "source": "Neural Non-Rigid Tracking.docx",
+    "folder": "04-01 Neural non-rigid tracking",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 9
+  },
+  "guide-to-nvidia-s-kaolin-a-3d-deep-learning-library": {
+    "source": "NVIDIA’s Kaolin.docx",
+    "folder": "05-07 NVIDIA's Kaolin",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 18
+  },
+  "getting-started-with-object-detection-using-tensorflow": {
+    "source": "Object Detection Using TensorFlow.docx",
+    "folder": "05-17 Object Detection",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 22
+  },
+  "ode2vae-deep-generative-second-order-odes": {
+    "source": "ODE2VAE_ Deep generative second order ODEs.docx",
+    "folder": "03-05 ODE 2 VAE",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 9
+  },
+  "getting-started-with-opencv-in-python": {
+    "source": "OpenCV Python Getting Started.docx",
+    "folder": "04-09 Getting Started OpenCV",
+    "match_score": 0.75,
+    "notes": [],
+    "images": 14
+  },
+  "how-point-transformer-excels-in-3d-image-processing": {
+    "source": "Point Transformer.docx",
+    "folder": "04-12 Point Transformer",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 7
+  },
+  "guide-to-pykg2vec-a-python-library-for-knowledge-graph-embedding": {
+    "source": "Pykg2vec.docx",
+    "folder": "04-07 Pykg2vec",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 10
+  },
+  "guide-to-pyterrier-a-python-framework-for-information-retrieval": {
+    "source": "PyTerrier.docx",
+    "folder": "04-15 PyTerrier",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 15
+  },
+  "python-oops": {
+    "source": "Python OOPS.docx",
+    "folder": "04-08 Python OOPS",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 9
+  },
+  "real-time-gui-interactions-with-opencv-in-python": {
+    "source": "Real-time GUI Interactions with OpenCV.docx",
+    "folder": "04-14 OpenCV GUI interaction",
+    "match_score": 0.57,
+    "notes": [],
+    "images": 14
+  },
+  "ultimate-guide-to-recursion-and-iteration-in-python": {
+    "source": "Recursion in Python.docx",
+    "folder": "05-24 Recursion Iteration",
+    "match_score": 0.74,
+    "notes": [],
+    "images": 11
+  },
+  "how-score-based-sde-excels-in-generative-modeling": {
+    "source": "Score-based Generative Modeling.docx",
+    "folder": "04-29 Score-based Generative Modeling thru SDE",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 21
+  },
+  "pytorch-code-for-self-attention-computer-vision": {
+    "source": "Self-Attention-CV.docx",
+    "folder": "03-11 Self Attention CV",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 12
+  },
+  "guide-to-selftime-self-supervised-time-series-representation-learning-framework": {
+    "source": "SelfTime.docx",
+    "folder": "03-22 SelfTime",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 9
+  },
+  "getting-started-with-semantic-segmentation-using-tensorflow-keras": {
+    "source": "Semantic Segmentation Using TensorFlow Keras.docx",
+    "folder": "05-12 segmentation TF Keras",
+    "match_score": 0.65,
+    "notes": [],
+    "images": 24
+  },
+  "getting-started-with-sentiment-analysis-using-tensorflow-keras": {
+    "source": "Sentiment Analysis Using TensorFlow.docx",
+    "folder": "05-25 Sentiment Analysis TensorFlow",
+    "match_score": 0.91,
+    "notes": [],
+    "images": 15
+  },
+  "introduction-to-siren-sinusoidal-representation-networks-for-implicit-neural": {
+    "source": "SIREN.docx",
+    "folder": "03-19 Siren",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 13
+  },
+  "guide-to-intel-s-stable-view-synthesis-a-state-of-art-3d-photorealistic": {
+    "source": "Stable view synthesis.docx",
+    "folder": "03-03 Stable View Synthesis",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 11
+  },
+  "guide-to-stripe-shape-and-time-diversity-in-probabilistic-forecast": {
+    "source": "STRIPE.docx",
+    "folder": "03-18 STRIPE",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 8
+  },
+  "complete-guide-to-t2t-vit-training-vision-transformers-efficiently-with-minimal": {
+    "source": "T2T-ViT.docx",
+    "folder": "03-25 T2T-ViT",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 8
+  },
+  "guide-to-google-s-tensor2tensor-for-neural-machine-translation": {
+    "source": "Tensor2Tensor.docx",
+    "folder": "03-10 Tensor2Tensor",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 1
+  },
+  "tensorflow-3d": {
+    "source": "TensorFlow 3D.docx",
+    "folder": "02-26 Tensorflow 3D",
+    "match_score": 1.0,
+    "notes": [],
+    "images": 0
+  },
+  "exploring-transfer-learning-using-tensorflow-keras": {
+    "source": "Transfer Learning Using TensorFlow Keras.docx",
+    "folder": "05-10 Transfer Learning TF Keras",
+    "match_score": 0.79,
+    "notes": [],
+    "images": 25
+  },
+  "hands-on-transunet-transformers-for-medical-image-segmentation": {
+    "source": "TransUNet_ Transformers for Medical Image Segmentation.docx",
+    "folder": "03-08 TransUNet",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 7
+  },
+  "guide-to-vdsm-a-deep-state-space-model-for-video-disentanglement": {
+    "source": "VDSM - Disentangling Sequences.docx",
+    "folder": "05-14 VDSM Disentangling Video Sequences",
+    "match_score": 0.9,
+    "notes": [],
+    "images": 10
+  },
+  "_folders_without_docx": [
+    "02-24 Assignment"
+  ]
+}
